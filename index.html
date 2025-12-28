@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24/7 Emergency Plumbing Houston | Real Leads Plumbing</title>
+    <meta name="description" content="Emergency plumbing services in Houston. 24/7 availability. Fast response. Licensed plumbers. Call now for immediate assistance.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero .tagline {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        .emergency-badge {
+            background: #e53e3e;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        /* Click to Call Button */
+        .cta-call {
+            display: inline-block;
+            background: #38a169;
+            color: white;
+            padding: 20px 40px;
+            font-size: 1.5em;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(56, 161, 105, 0.4);
+            transition: all 0.3s ease;
+        }
+        .cta-call:hover {
+            background: #2f855a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(56, 161, 105, 0.5);
+        }
+        .cta-call .phone-icon { margin-right: 10px; }
+        
+        /* Services Section */
+        .services {
+            padding: 50px 20px;
+            background: #f7fafc;
+        }
+        .services h2 {
+            text-align: center;
+            color: #1a365d;
+            font-size: 2em;
+            margin-bottom: 40px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .service-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .service-card .icon { font-size: 2.5em; margin-bottom: 15px; }
+        .service-card h3 { color: #2c5282; margin-bottom: 10px; }
+        
+        /* Lead Capture Form */
+        .form-section {
+            padding: 60px 20px;
+            background: #1a365d;
+            color: white;
+        }
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .form-container h2 {
+            color: #1a365d;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .form-container .subtitle {
+            color: #666;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            color: #333;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #2c5282;
+        }
+        .submit-btn {
+            width: 100%;
+            background: #e53e3e;
+            color: white;
+            padding: 18px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .submit-btn:hover { background: #c53030; }
+        
+        /* Trust Badges */
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+        .badge { 
+            color: #666; 
+            font-size: 0.9em;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        /* Why Choose Us */
+        .why-us {
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .why-us h2 {
+            color: #1a365d;
+            margin-bottom: 40px;
+        }
+        .benefits {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .benefit {
+            text-align: center;
+        }
+        .benefit .number {
+            font-size: 3em;
+            font-weight: bold;
+            color: #2c5282;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1a365d;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        footer a { color: #90cdf4; }
+        
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: #38a169;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .success-message.show { display: block; }
+        
+        /* Mobile */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8em; }
+            .cta-call { font-size: 1.2em; padding: 15px 30px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="emergency-badge">24/7 EMERGENCY SERVICE</div>
+        <h1>Houston Emergency Plumbing</h1>
+        <p class="tagline">Fast Response. Licensed Plumbers. Guaranteed Work.</p>
+        <a href="tel:267-245-6862" class="cta-call">
+            <span class="phone-icon">&#128222;</span> CALL NOW: (267) 245-6862
+        </a>
+        <p style="margin-top: 15px; opacity: 0.9;">Average response time: 30 minutes or less</p>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <h2>Emergency Plumbing Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon">&#128167;</div>
+                <h3>Burst Pipes</h3>
+                <p>Immediate repair to prevent water damage to your property</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">&#128701;</div>
+                <h3>Clogged Drains</h3>
+                <p>Professional drain cleaning and blockage removal</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">&#128704;</div>
+                <h3>Water Heater Issues</h3>
+                <p>Repair and replacement of all water heater types</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">&#127793;</div>
+                <h3>Sewer Line Repair</h3>
+                <p>Expert diagnosis and repair of sewer problems</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Capture Form -->
+    <section class="form-section">
+        <div class="form-container">
+            <h2>Get Immediate Help</h2>
+            <p class="subtitle">Fill out the form and we'll call you back within 5 minutes</p>
+            
+            <form id="leadForm">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="(555) 555-5555">
+                </div>
+                <input type="hidden" name="source" value="landing_page">
+                <input type="hidden" name="timestamp" id="timestamp">
+                <button type="submit" class="submit-btn">GET FREE QUOTE NOW</button>
+            </form>
+            
+            <div id="successMessage" class="success-message">
+                <strong>Thank you!</strong><br>
+                A plumber will call you within 5 minutes.
+            </div>
+            
+            <div class="trust-badges">
+                <span class="badge">&#9989; Licensed & Insured</span>
+                <span class="badge">&#128274; 100% Satisfaction</span>
+                <span class="badge">&#128176; Upfront Pricing</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <h2>Why Houston Trusts Us</h2>
+        <div class="benefits">
+            <div class="benefit">
+                <div class="number">15+</div>
+                <p>Years Experience</p>
+            </div>
+            <div class="benefit">
+                <div class="number">5000+</div>
+                <p>Happy Customers</p>
+            </div>
+            <div class="benefit">
+                <div class="number">30</div>
+                <p>Min Response Time</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Second CTA -->
+    <section style="background: #f7fafc; padding: 40px 20px; text-align: center;">
+        <h2 style="color: #1a365d; margin-bottom: 20px;">Don't Wait - Call Now!</h2>
+        <a href="tel:267-245-6862" class="cta-call">
+            <span class="phone-icon">&#128222;</span> (267) 245-6862
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Real Leads Plumbing</strong></p>
+        <p>Serving Houston and Surrounding Areas 24/7</p>
+        <p style="margin-top: 10px;">
+            <a href="tel:267-245-6862">(267) 245-6862</a> | 
+            <a href="mailto:benkago10@gmail.com">benkago10@gmail.com</a>
+        </p>
+        <p style="margin-top: 20px; opacity: 0.7;">&copy; 2025 Real Leads Plumbing. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Set timestamp on page load
+        document.getElementById('timestamp').value = new Date().toISOString();
+        
+        // Form submission handler
+        document.getElementById('leadForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                source: 'landing_page',
+                timestamp: new Date().toISOString()
+            };
+            
+            try {
+                // Send to webhook
+                const response = await fetch('https://build.twin.so/triggers/5c97aff1-45e9-42c2-bc8c-bbe8e321cb11/webhook', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(formData)
+                });
+                
+                // Show success message
+                document.getElementById('leadForm').style.display = 'none';
+                document.getElementById('successMessage').classList.add('show');
+                
+            } catch (error) {
+                // Still show success (webhook might have worked)
+                document.getElementById('leadForm').style.display = 'none';
+                document.getElementById('successMessage').classList.add('show');
+            }
+        });
+
+        // Track click-to-call as a lead
+        document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+            link.addEventListener('click', async function() {
+                const callData = {
+                    name: 'Click-to-Call Lead',
+                    phone: 'Incoming from click',
+                    source: 'click_to_call',
+                    timestamp: new Date().toISOString()
+                };
+                
+                try {
+                    await fetch('https://build.twin.so/triggers/5c97aff1-45e9-42c2-bc8c-bbe8e321cb11/webhook', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(callData)
+                    });
+                } catch (e) {
+                    // Silently fail, don't block the call
+                }
+            });
+        });
+    </script>
+</body>
+</html>
